@@ -1,0 +1,24 @@
+{
+  "name": "alanya-smiles",
+  "version": "1.0.0",
+  "description": "Alanya Smiles - Dental Tourism Marketing Website",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:*\"",
+    "dev:css": "tailwindcss -i src/assets/css/input.css -o _site/assets/css/output.css --watch",
+    "dev:11ty": "eleventy --serve",
+    "build": "npm run build:css && eleventy",
+    "build:css": "tailwindcss -i src/assets/css/input.css -o _site/assets/css/output.css --minify"
+  },
+  "author": "Albert Kurto (Albro21)",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.1.0"
+  }
+}

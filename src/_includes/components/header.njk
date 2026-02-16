@@ -1,0 +1,87 @@
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+  <nav class="container mx-auto px-4 py-4">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+        <img src="/assets/images/logo.png" alt="Alanya Smiles" class="w-10 h-10" />
+        <span class="text-2xl font-bold" style="color: var(--color-primary);">{{ site.title }}</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden lg:flex items-center gap-8">
+
+        <a href="/#services" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Services</a>
+        <a href="/#how-it-works" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">How It Works</a>
+        <a href="/#clinics" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Clinics</a>
+        <a href="/#why-choose-alanya" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Why Alanya?</a>
+        <a href="/#testimonials" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Testimonials</a>
+        <a href="/#faq" class="hover:opacity-80 transition-opacity" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">FAQ</a>
+
+        <!-- Language Selector -->
+        <div class="relative" id="language-selector-wrapper">
+          <button class="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-gray-100 transition-colors" id="language-btn" style="color: var(--color-neutral-text-body);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+              <path d="M2 12h20"></path>
+            </svg>
+            <span class="text-xl">🇬🇧</span>
+            <span class="hidden md:inline text-sm">EN</span>
+          </button>
+
+          <!-- Language Dropdown -->
+          <div class="absolute top-full right-0 mt-2 bg-white rounded-lg shadow-xl border py-2 min-w-45 z-50 hidden" id="language-dropdown" style="border-color: var(--color-neutral-border);">
+            <button class="w-full px-4 py-2 flex items-center gap-3 hover:bg-gray-50 transition-colors text-left" style="color: var(--color-neutral-text-body);">
+              <span class="text-xl">🇬🇧</span>
+              <span class="text-sm">English</span>
+            </button>
+            <button class="w-full px-4 py-2 flex items-center gap-3 hover:bg-gray-50 transition-colors text-left" style="color: var(--color-neutral-text-body);">
+              <span class="text-xl">🇱🇹</span>
+              <span class="text-sm">Lietuvių</span>
+            </button>
+            <button class="w-full px-4 py-2 flex items-center gap-3 hover:bg-gray-50 transition-colors text-left" style="color: var(--color-neutral-text-body);">
+              <span class="text-xl">🇱🇻</span>
+              <span class="text-sm">Latviešu</span>
+            </button>
+            <button class="w-full px-4 py-2 flex items-center gap-3 hover:bg-gray-50 transition-colors text-left" style="color: var(--color-neutral-text-body);">
+              <span class="text-xl">🇪🇪</span>
+              <span class="text-sm">Eesti</span>
+            </button>
+            <button class="w-full px-4 py-2 flex items-center gap-3 hover:bg-gray-50 transition-colors text-left" style="color: var(--color-neutral-text-body);">
+              <span class="text-xl">🇷🇺</span>
+              <span class="text-sm">Русский</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <button class="px-6 py-2 rounded-full text-white font-medium hover:shadow-lg transition-all duration-300" style="background: linear-gradient(to right, var(--color-primary), var(--color-primary-light));">
+          Book Consultation
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="lg:hidden p-2" id="menu-toggle" style="color: var(--color-neutral-text-body);">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden lg:hidden border-t" style="border-color: var(--color-neutral-border);">
+    <div class="container mx-auto px-4 py-4 flex flex-col gap-4">
+      <a href="/#services" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Services</a>
+      <a href="/#how-it-works" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">How It Works</a>
+      <a href="/#clinics" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Clinics</a>
+      <a href="/#why-choose-alanya" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Why Alanya?</a>
+      <a href="/#testimonials" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">Testimonials</a>
+      <a href="/#faq" class="hover:opacity-80 transition-opacity font-medium" style="color: var(--color-neutral-text-body); scroll-behavior: smooth;">FAQ</a>
+      </nav>
+      <button class="w-full px-6 py-2 rounded-full text-white font-medium text-center" style="background: linear-gradient(to right, var(--color-primary), var(--color-primary-light));">
+        Book Consultation
+      </button>
+    </div>
+  </div>
+</header>

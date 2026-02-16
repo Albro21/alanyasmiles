@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="{{ description or site.description }}" />
+    <meta name="author" content="{{ site.author }}" />
+    <meta name="last-modified" content="{{ site.lastModified }}" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="og:title" content="{{ title or site.title }}" />
+    <meta property="og:description" content="{{ description or site.description }}" />
+    <meta property="og:image" content="{{ site.url }}/assets/images/og-image.jpg" />
+    <meta property="og:site_name" content="{{ site.title }}" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="twitter:title" content="{{ title or site.title }}" />
+    <meta property="twitter:description" content="{{ description or site.description }}" />
+    <meta property="twitter:image" content="{{ site.url }}/assets/images/twitter-image.jpg" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicons/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicons/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/assets/images/favicons/apple-touch-icon.png" />
+    <link rel="android-chrome" sizes="192x192" href="/assets/images/favicons/android-chrome-192x192.png" />
+    <link rel="android-chrome" sizes="512x512" href="/assets/images/favicons/android-chrome-512x512.png" />
+    <link rel="manifest" href="/assets/images/favicons/site.webmanifest" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/output.css" />
+
+    <!-- Preload fonts -->
+    <link rel="preload" as="font" href="/assets/fonts/inter-var.woff2" type="font/woff2" crossorigin />
+
+    <!-- Language alternatives -->
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}" />
+    {% for lang in site.languages %}
+      <link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}/{{ lang }}/" />
+    {% endfor %}
+
+    <title>{{ title or site.title }}</title>
+  </head>
+
+  <body>
+    <!-- Skip to main content link -->
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <!-- Navigation -->
+    {% include "components/header.njk" %}
+
+    <!-- Main content -->
+    <main id="main">
+      {{ content | safe }}
+    </main>
+
+    <!-- Footer -->
+    {% include "components/footer.njk" %}
+
+    <!-- Scripts -->
+    <script src="/assets/js/script.js" defer></script>
+  </body>
+</html>
